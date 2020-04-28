@@ -48,9 +48,9 @@ _A small note: The server downtimes here will have stopped users from being able
 | 09 July 2018 | 23:11 | 23:12 | 1 minute | Monday |
 | 25 June 2018 | 04:34 | 04:37 | 3 minutes | Monday |
 | 06 June 2018 | 09:25 | 09:28 | 2 minutes | Wednesday |
-| 04 June 2018 | 07:46 | 07:48 | 2 minutes | Monday | Amazon ECS Service cycling |
-| 04 June 2018 | 07:08 | 07:23 | 14 minutes | Monday | Amazon ECS Service cycling|
-| 04 June 2018 | 05:40 | 05:55 | 14 minutes | Monday | Amazon ECS Service cycling|
+| 04 June 2018 | 07:46 | 07:48 | 2 minutes | Monday | Amazon ECS cycling |
+| 04 June 2018 | 07:08 | 07:23 | 14 minutes | Monday | Amazon ECS cycling|
+| 04 June 2018 | 05:40 | 05:55 | 14 minutes | Monday | Amazon ECS cycling|
 
 ## Assumptions
 Business hours are 8am to 8pm AEST, Mon-Fri.  
