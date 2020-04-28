@@ -20,7 +20,7 @@
 | ---- | ---- | -- | --------: | :---: | -------- |
 | 25 August 2019 | 15:39 | 15:43 | 3 minutes | Sunday | |
 | 02 July 2019 | 11:14 | 12:00 | 45 minutes | Tuesday | |
-| 24 June 2019 | 15:30 | 16:44 | 73 minutes | Monday | REDIS error |
+| 24 June 2019 | 15:30 | 16:44 | 73 minutes | Monday | AWS REDIS failure |
 | 24 June 2019 | 07:57 | 07:58 | 1 minute | Monday | |
 | 01 June 2019 | 10:29 | 10:41 | 11 minutes | Saturday | |
 
@@ -39,16 +39,16 @@
 | ---- | ---- | --- | --------: | :---: | -------- |
 | 07 Dec 2018 | 18:43 | 20:03 | 79 minutes | Friday | |
 | 07 Dec 2018 | 18:00 | 18:40 | 39 minutes | Friday | |
-| 30 Sept 2018 | 16:39 | 21:29 | 289 minutes | Sunday | System upgrade |
+| 30 Sept 2018 | 16:39 | 21:29 | 289 minutes | Sunday | System upgrade due to memory errors |
 | 28 July 2018 | 04:02 | 04:24 | 21 minutes | Saturday |
 | 10 July 2018 | 13:15 | 13:18 | 3 minutes | Tuesday |
 | 10 July 2018 | 12:39 | 12:40 | 1 minute | Tuesday |
 | 09 July 2018 | 23:11 | 23:12 | 1 minute | Monday |
 | 25 June 2018 | 04:34 | 04:37 | 3 minutes | Monday |
 | 06 June 2018 | 09:25 | 09:28 | 2 minutes | Wednesday |
-| 04 June 2018 | 07:46 | 07:48 | 2 minutes | Monday | Service upgrade |
-| 04 June 2018 | 07:08 | 07:23 | 14 minutes | Monday | Service upgrade |
-| 04 June 2018 | 05:40 | 05:55 | 14 minutes | Monday | Service upgrade |
+| 04 June 2018 | 07:46 | 07:48 | 2 minutes | Monday | Amazon ECS Service cycling |
+| 04 June 2018 | 07:08 | 07:23 | 14 minutes | Monday | Amazon ECS Service cycling|
+| 04 June 2018 | 05:40 | 05:55 | 14 minutes | Monday | Amazon ECS Service cycling|
 
 ## Assumptions
 
