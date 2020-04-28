@@ -1,4 +1,4 @@
-Note: The server downtimes here stopped users from being able to log into their application. They did not stop them using their application if they were already logged in.  
+_A small note: The server downtimes here stopped users from being able to log into their application. They did not stop them using their application if they were already logged in._  
 
 
 
