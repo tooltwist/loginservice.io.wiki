@@ -3,6 +3,14 @@ _A small note: The server downtimes here will have stopped users from being able
 
 
 # 2020
+### Summary
+
+| Classification | Total | Downtime | Uptime |
+| -------------- | ----- | -------- | ------ |
+| Total | 0 minutes | 0.00% | **100%** |
+| Business hours | 0 minutes | 0.00% | **100%** |  
+
+### Log
 | Date | Down | Up | Duration | Day | Comments |
 | ---- | ---- | --- | -------- | -------- | ------ |
 | | | | 0 | | First quarter 2020 |
