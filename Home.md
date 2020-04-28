@@ -3,7 +3,7 @@ The main documentation for Loginservice is found at [http://loginservice.io](), 
 &nbsp;  
 
 
-### Information
+## Information
 [[Downtime history]]  
 
 &nbsp;  
