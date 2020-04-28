@@ -1,37 +1,59 @@
 
 
 # 2020
+| Date | Down | Up | Duration | Day | Comments |
+| ---- | ---- | --- | -------- | -------- | ------ |
+| | | | 0 | | First quarter 2020 |
+
 
 # 2019
+### Summary
 
-| Date | Down | Up | Duration | Comments |
-| ---- | ---- | --- | -------- | -------- |
-| 10 July 2018 | 00:00 |
-| 10 July 2018 | 00:00 |
-| 10 July 2018 | 00:00 |
-| 10 July 2018 | 00:00 |
-| 01 June 2019 | 10:29 | 
-
-## 2018
-#### Summary
-Total: 468 minutes (99.91% uptime)
-Unscheduled: 149 minutes (99.972% uptime)
-(525,600 minutes in 2018)
-Business Hours (8am to 8pm AEST, Mon-Fri): 242 minutes (
+| Classification | Total | Downtime | Uptime |
+| -------------- | ----- | -------- | ------ |
+| Total | 133 minutes | 0.0253% | **899.974%** |
+| Unscheduled | 133 minutes | 0.0253% | **99.974%** |
+| Business hours | 133 minutes | 0.0710% | **99.929%** |  
 
 #### Log
-| Date | Down | Up | Duration | Comments |
-| ---- | ---- | --- | -------- | -------- |
-| 07 Dec 2018 | 18:43 | 20:03 | 79 minutes |  |
-| 07 Dec 2018 | 18:00 | 18:40 | 39 minutes |  |
-| 30 Sept 2018 | 16:39 | 21:29 | 289 minutes | System upgrade (Sunday) |
-| 28 July 2018 | 04:02 | 04:24 | 21 minutes |  |
-| 10 July 2018 | 13:15 | 13:18 | 3 minutes |  |
-| 10 July 2018 | 12:39 | 12:40 | 1 minute |  |
-| 09 July 2018 | 23:11 | 23:12 | 1 minute |  |
-| 25 June 2018 | 04:34 | 04:37 | 3 minutes |  |
-| 06 June 2018 | 09:25 | 09:28 | 2 minutes |  |
-| 04 June 2018 | 07:46 | 07:48 | 2 minutes | Service upgrade |
-| 04 June 2018 | 07:08 | 07:23 | 14 minutes | Service upgrade |
-| 04 June 2018 | 05:40 | 05:55 | 14 minutes | Service upgrade |
+| Date | Down | Up | Duration | Day | Comments |
+| ---- | ---- | -- | --------: | :---: | -------- |
+| 25 August 2019 | 15:39 | 15:43 | 3 minutes |
+| 02 July 2019 | 11:14 | 12:00 | 45 minutes | 
+| 24 June 2019 | 15:30 | 16:44 | 73 minutes | | REDIS error |
+| 24 June 2019 | 07:57 | 07:58 | 1 minute |
+| 01 June 2019 | 10:29 | 10:41 | 11 minutes |
 
+# 2018
+#### Summary
+
+
+| Classification | Total | Downtime | Uptime |
+| -------------- | ----- | -------- | ------ |
+| Total | 468 minutes | 0.0890% | **99.91%**  |
+| Unscheduled | 149 minutes | 0.0283% | **99.972%** |
+| Business Hours | 124 minutes | 0.06623% | **99.933%** |
+
+#### Log
+| Date | Down | Up | Duration | Day | Comments |
+| ---- | ---- | --- | --------: | :---: | -------- |
+| 07 Dec 2018 | 18:43 | 20:03 | 79 minutes | Friday | |
+| 07 Dec 2018 | 18:00 | 18:40 | 39 minutes | Friday | |
+| 30 Sept 2018 | 16:39 | 21:29 | 289 minutes | Sunday | System upgrade |
+| 28 July 2018 | 04:02 | 04:24 | 21 minutes | Saturday |
+| 10 July 2018 | 13:15 | 13:18 | 3 minutes | Tuesday |
+| 10 July 2018 | 12:39 | 12:40 | 1 minute | Tuesday |
+| 09 July 2018 | 23:11 | 23:12 | 1 minute | Monday |
+| 25 June 2018 | 04:34 | 04:37 | 3 minutes | Monday |
+| 06 June 2018 | 09:25 | 09:28 | 2 minutes | Wednesday |
+| 04 June 2018 | 07:46 | 07:48 | 2 minutes | Monday | Service upgrade |
+| 04 June 2018 | 07:08 | 07:23 | 14 minutes | Monday | Service upgrade |
+| 04 June 2018 | 05:40 | 05:55 | 14 minutes | Monday | Service upgrade |
+
+## Assumptions
+
+Business hours are 8am to 8pm AEST, Mon-Fri.
+
+non-leap year:  
+525,600 minutes (365 days * 24 hours * 60 minutes)  
+187,200 business minutes (52 weeks x 5 days x 12 hours x 60 minutes)  
