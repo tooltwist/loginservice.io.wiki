@@ -1,4 +1,4 @@
-The main documentation for Loginservice can be found at [http://loginservice.io](). This wiki provides additional information that may be updated more frequently.
+The main documentation for Loginservice is found at [http://loginservice.io](), however this wiki provides additional information that may be updated more frequently.
 
 
 [[Downtime history]]  
