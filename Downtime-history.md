@@ -13,16 +13,16 @@
 | -------------- | ----- | -------- | ------ |
 | Total | 133 minutes | 0.0253% | **899.974%** |
 | Unscheduled | 133 minutes | 0.0253% | **99.974%** |
-| Business hours | 133 minutes | 0.0710% | **99.929%** |  
+| Business hours | 121 minutes | 0.0646% | **99.935%** |  
 
 #### Log
 | Date | Down | Up | Duration | Day | Comments |
 | ---- | ---- | -- | --------: | :---: | -------- |
-| 25 August 2019 | 15:39 | 15:43 | 3 minutes |
-| 02 July 2019 | 11:14 | 12:00 | 45 minutes | 
-| 24 June 2019 | 15:30 | 16:44 | 73 minutes | | REDIS error |
-| 24 June 2019 | 07:57 | 07:58 | 1 minute |
-| 01 June 2019 | 10:29 | 10:41 | 11 minutes |
+| 25 August 2019 | 15:39 | 15:43 | 3 minutes | Sunday | |
+| 02 July 2019 | 11:14 | 12:00 | 45 minutes | Tuesday | |
+| 24 June 2019 | 15:30 | 16:44 | 73 minutes | Monday | REDIS error |
+| 24 June 2019 | 07:57 | 07:58 | 1 minute | Monday | |
+| 01 June 2019 | 10:29 | 10:41 | 11 minutes | Saturday | |
 
 # 2018
 #### Summary
