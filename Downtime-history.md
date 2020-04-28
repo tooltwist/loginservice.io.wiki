@@ -11,7 +11,7 @@
 
 | Classification | Total | Downtime | Uptime |
 | -------------- | ----- | -------- | ------ |
-| Total | 133 minutes | 0.0253% | **899.974%** |
+| Total | 133 minutes | 0.0253% | **99.974%** |
 | Unscheduled | 133 minutes | 0.0253% | **99.974%** |
 | Business hours | 121 minutes | 0.0646% | **99.935%** |  
 
@@ -30,7 +30,7 @@
 
 | Classification | Total | Downtime | Uptime |
 | -------------- | ----- | -------- | ------ |
-| Total | 468 minutes | 0.0890% | **99.91%**  |
+| Total | 468 minutes | 0.0890% | **99.910%**  |
 | Unscheduled | 149 minutes | 0.0283% | **99.972%** |
 | Business Hours | 124 minutes | 0.06623% | **99.933%** |
 
