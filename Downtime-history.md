@@ -51,9 +51,12 @@
 | 04 June 2018 | 05:40 | 05:55 | 14 minutes | Monday | Amazon ECS Service cycling|
 
 ## Assumptions
-
-Business hours are 8am to 8pm AEST, Mon-Fri.
+Business hours are 8am to 8pm AEST, Mon-Fri.  
 
 non-leap year:  
 525,600 minutes (365 days * 24 hours * 60 minutes)  
 187,200 business minutes (52 weeks x 5 days x 12 hours x 60 minutes)  
+
+leap year (e.g. 2020):  
+525,684 minutes (525,600 + (24 hours * 60 minutes))  
+187,920 minutes (187,200 + (12 * 60))  
